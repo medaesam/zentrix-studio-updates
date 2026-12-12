@@ -1,12 +1,12 @@
 {
-  "version": "2.4.0",
-  "file": "Zentrix-Studio-update-2.4.0.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.4.0.zip",
-  "sha256": "d64871d738b730d02643ecc7949d1afeef312b5e1ebe0c3e73922ea17698ee5e",
-  "size": 29320357,
-  "sig": "MEQCICBMI0HLufup6wxL77kbkLnem/u9mETQD6pOrpTKh7kTAiAdSRg05P8QPazgh03ZE/xCEc43eZ4RSS61sMNM+dTwZg==",
+  "version": "2.4.1",
+  "file": "Zentrix-Studio-update-2.4.1.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.4.1.zip",
+  "sha256": "efd120b6b2b77ecba1b2be69ffc94c65e76bd2271686cb9d0ddcba1d48b74a36",
+  "size": 29323403,
+  "sig": "MEYCIQC3MOYKwF1TnskM252hgDtIElH2qDc83y1vUENkk8zc8AIhAOSvdcr4DT7YP/q/ISkfsNbV74Pk65JMRQeIIGlO4pE0",
   "notes": {
-    "ar": "مكتبة الأصوات الكبيرة: اختار فولدر الأصوات مرة واحدة (زي SOUND EFFECTS) وكل الأقسام بتظهر بالعربي — بريميوم، ترند، ووش، سينمائي، ميمز…|بحث في آلاف الأصوات، اسمع وضيف عند المؤشر بضغطة|🏷 على أي صوت من المكتبة يخليه من أصوات البراند",
-    "en": "Big sound library: choose the sounds folder once (e.g. SOUND EFFECTS) and every section shows up — premium, viral, whoosh, cinematic, memes…|Search thousands of sounds, listen and drop at the playhead in one click|🏷 on any library sound adds it to the brand"
+    "ar": "لوكات العربيات بقت «فلاتر ولوكات»: أكتر من ١٠٠ فلتر|أقسام جديدة: ترند، بريميوم، دارك، أشخاص وبشرة، فاشون، أكل ومنتجات، سينمائي، فينتدج — والعربيات زي ما هي|فلاتر البشرة معمولة تحافظ على لون الوش طبيعي",
+    "en": "Car looks are now «Filters & looks»: 100+ filters|New sections: trending, premium, dark, people & skin, fashion, food & products, cinematic, vintage — cars kept|Skin filters keep faces natural"
   }
 }
