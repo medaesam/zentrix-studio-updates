@@ -1,12 +1,12 @@
 {
-  "version": "2.4.1",
-  "file": "Zentrix-Studio-update-2.4.1.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.4.1.zip",
-  "sha256": "efd120b6b2b77ecba1b2be69ffc94c65e76bd2271686cb9d0ddcba1d48b74a36",
-  "size": 29323403,
-  "sig": "MEYCIQC3MOYKwF1TnskM252hgDtIElH2qDc83y1vUENkk8zc8AIhAOSvdcr4DT7YP/q/ISkfsNbV74Pk65JMRQeIIGlO4pE0",
+  "version": "2.4.2",
+  "file": "Zentrix-Studio-update-2.4.2.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.4.2.zip",
+  "sha256": "622efcd5f7fcc6cf7d057a852fe64a8f48454575d2e0b0567a90ce9a5a312514",
+  "size": 29327244,
+  "sig": "MEYCIQDDQR0jupgq4Q/FdH3oZ5rzaCYjR5hotHZyh9ymYn+ltgIhALGR7rfFRIa9Fm52cusUgWboxNqfj49tM5SnZKG9DXCL",
   "notes": {
-    "ar": "لوكات العربيات بقت «فلاتر ولوكات»: أكتر من ١٠٠ فلتر|أقسام جديدة: ترند، بريميوم، دارك، أشخاص وبشرة، فاشون، أكل ومنتجات، سينمائي، فينتدج — والعربيات زي ما هي|فلاتر البشرة معمولة تحافظ على لون الوش طبيعي",
-    "en": "Car looks are now «Filters & looks»: 100+ filters|New sections: trending, premium, dark, people & skin, fashion, food & products, cinematic, vintage — cars kept|Skin filters keep faces natural"
+    "ar": "انتقالات: +٣٠ انتقال بدل ١٠ — زووم أوت، بنش، لفّة ٣٦٠ و٩٠، سحبات في كل الاتجاهات، سحبة + زووم، ميلة، رجّة، سلايد، دايرة وأكتر|انتقالات من مكتبتك: اختار فولدر الفيلم برن والجليتش واللايت ليك، شوف صورة كل واحد، ويتحط فوق القطع وخلفيته السودا تختفي",
+    "en": "Transitions: 30+ instead of 10 — zoom out, punch, spin 360 and 90, whips in every direction, whip zoom, tilt, shake, slide, iris and more|Transitions from your library: choose your film burns / glitch / light leak folder, see each one, and it goes over the cut with its black background removed"
   }
 }
