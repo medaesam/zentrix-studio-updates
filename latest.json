@@ -1,12 +1,12 @@
 {
-  "version": "2.4.2",
-  "file": "Zentrix-Studio-update-2.4.2.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.4.2.zip",
-  "sha256": "622efcd5f7fcc6cf7d057a852fe64a8f48454575d2e0b0567a90ce9a5a312514",
-  "size": 29327244,
-  "sig": "MEYCIQDDQR0jupgq4Q/FdH3oZ5rzaCYjR5hotHZyh9ymYn+ltgIhALGR7rfFRIa9Fm52cusUgWboxNqfj49tM5SnZKG9DXCL",
+  "version": "2.5.0",
+  "file": "Zentrix-Studio-update-2.5.0.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.5.0.zip",
+  "sha256": "370f052c9644a5b887abf6f95c1a76fc0803ef28098bf008092508a27be690e5",
+  "size": 29335514,
+  "sig": "MEUCIQDOljeW2vYMC0lqkySFrNbYJlnozTbwE/WpBeyefhWH2wIgX3cSWepjt2o/rwMSLkV5SwCWwCiV/G67eRzr3cmv0Qo=",
   "notes": {
-    "ar": "انتقالات: +٣٠ انتقال بدل ١٠ — زووم أوت، بنش، لفّة ٣٦٠ و٩٠، سحبات في كل الاتجاهات، سحبة + زووم، ميلة، رجّة، سلايد، دايرة وأكتر|انتقالات من مكتبتك: اختار فولدر الفيلم برن والجليتش واللايت ليك، شوف صورة كل واحد، ويتحط فوق القطع وخلفيته السودا تختفي",
-    "en": "Transitions: 30+ instead of 10 — zoom out, punch, spin 360 and 90, whips in every direction, whip zoom, tilt, shake, slide, iris and more|Transitions from your library: choose your film burns / glitch / light leak folder, see each one, and it goes over the cut with its black background removed"
+    "ar": "بودكاست مالتي كام: الأداة بتقطع بين الكاميرات لوحدها على حسب مين بيتكلم|شغّالة بمايك لكل واحد (من غير نت) أو بمايك واحد والـ AI يفرّق الأصوات|قواعد مونتير: أقل مدة للقطة، تأخير بسيط قبل القطع، لقطة واسعة لما الاتنين يتكلموا أو في سكوت|مفيش حاجة بتتمسح — اللقطات بتتقفل بس، وتقدر تعمل نسخة من السيكوينس الأول",
+    "en": "Podcast multicam: switches cameras automatically by who is talking|Works with one mic per person (offline) or one mic with AI voice separation|Editor rules: shortest shot, small delay before cutting, wide shot on crosstalk or silence|Nothing is deleted — hidden shots are just switched off; optional sequence backup"
   }
 }
