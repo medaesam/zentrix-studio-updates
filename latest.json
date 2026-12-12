@@ -1,12 +1,12 @@
 {
-  "version": "2.3.1",
-  "file": "Zentrix-Studio-update-2.3.1.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.3.1.zip",
-  "sha256": "aa95c4b4772d144e16ac424766d20dc707d727c0ef38b6522c8b6fe9649afee1",
-  "size": 29307149,
-  "sig": "MEUCIAxtDj+ThVFUUTnZe1pferDyzfcab85vxXhOwx46pnANAiEAowKf13h5orCpGfWWWSdxfWcXjH7TcdhTttfW7rpOLoo=",
+  "version": "2.3.2",
+  "file": "Zentrix-Studio-update-2.3.2.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.3.2.zip",
+  "sha256": "1ccf363d313ce1b2a466d39e343c13fd5fb181c39fdbbadf0040a1cd5dcea664",
+  "size": 29308606,
+  "sig": "MEQCIFic5KBg/3cgUaLSPbjNzcFQPzeq9EblqU9FMWpA/07JAiBfEPRRkqQB5pgSj+4zQX61niriabVpB0H037W7XvAFsA==",
   "notes": {
-    "ar": "مكتبة B-Roll بقت شغالة من غير مفتاح، وإصلاح معاينة شكل الكابشن في ملفات البراندات.",
-    "en": "B-Roll works without a key, and the caption preview in Brand profiles is fixed."
+    "ar": "شوف النتيجة قبل ما تضيف: في الكابشن التلقائي دوس «شوف النتيجة على الفيديو» تشوف الكابشن على الكليب نفسه بالصوت قبل ما يتحط. وإصلاح معاينة البراندات، وB-Roll من غير مفتاح.",
+    "en": "Preview before adding: in Auto captions press «Preview on the video» to watch the captions on the clip itself, with sound, before they are placed. Plus the brand preview fix and B-Roll without a key."
   }
 }
