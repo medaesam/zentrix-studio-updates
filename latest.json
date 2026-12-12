@@ -1,12 +1,12 @@
 {
-  "version": "2.3.3",
-  "file": "Zentrix-Studio-update-2.3.3.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.3.3.zip",
-  "sha256": "4ba852fcb54bf2862fcb31d4d247a1f911870645f3ae7e0f04117915dbe42554",
-  "size": 29309316,
-  "sig": "MEYCIQCTou0CvD31HmiBFH8lme53ZDrAU7MX1mxHpuCOrzdYgQIhAPF8gi1axfJLktt9rvRZ89PWDk596nwGhLez+gYL42FA",
+  "version": "2.3.4",
+  "file": "Zentrix-Studio-update-2.3.4.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.3.4.zip",
+  "sha256": "3e2d03640dd2c6ca1b1b591bd1e1c994e0fd1635b571dc014e4cfdb600486424",
+  "size": 29315281,
+  "sig": "MEQCIFjXuATbnztP5OX5UZPyXymYJOGmg2dt/oFar/Ivz6h8AiALT01uW3UXdMcOY1LBZlZxihALWpt/G3mz3IhNIH2aSQ==",
   "notes": {
-    "ar": "رسالة تحديث جديدة فيها كل اللي اتضاف، وبعد التحديث بتقولك إيه الجديد|شوف النتيجة على الفيديو قبل ما الكابشن يتحط: دوس «شوف النتيجة على الفيديو» في الكابشن التلقائي|مكتبة B-Roll بقت شغالة من غير مفتاح|إصلاح معاينة الشكل في ملفات البراندات",
-    "en": "A clear update message with everything that is new, and a what's-new card after updating|Preview on the video before captions are placed: press «Preview on the video» in Auto captions|B-Roll works without a key|Fixed the look preview in Brand profiles"
+    "ar": "تتبّع الحركة بقى أسرع من ٣ لـ ٩ مرات، والبرنامج مش بيعلّق وهو بيتتبّع|البحث عن الأدوات بقى بيفهم الكلام المصري والإنجليزي والغلطات الإملائية (ترجمة، تراكينج، ساوند، كابشين…)|البحث في مكتبة B-Roll بقى بيفهم المصري (عربية بتجري بالليل ← car driving night) وبيفتكر اللي دوّرت عليه قبل كده",
+    "en": "Track motion is 3–9x faster and Premiere no longer freezes while tracking|Tool search understands Egyptian, English and typos|B-Roll search understands Egyptian slang and remembers past searches"
   }
 }
