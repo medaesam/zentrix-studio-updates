@@ -1,12 +1,12 @@
 {
-  "version": "2.3.5",
-  "file": "Zentrix-Studio-update-2.3.5.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.3.5.zip",
-  "sha256": "749612c8ddb7f38a4d78a8bb67c176cf6bb21d4d5a83fa4ed10f849efb60e74a",
-  "size": 29315290,
-  "sig": "MEUCIQDcwK33i0LETr1yAPz46xw9xxbe/IM+N2dL25V8ntLfCgIgDXU71Zea+SzE4mdIzxrbww4dLIum4IXT57/L+vlKikg=",
+  "version": "2.4.0",
+  "file": "Zentrix-Studio-update-2.4.0.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.4.0.zip",
+  "sha256": "d64871d738b730d02643ecc7949d1afeef312b5e1ebe0c3e73922ea17698ee5e",
+  "size": 29320357,
+  "sig": "MEQCICBMI0HLufup6wxL77kbkLnem/u9mETQD6pOrpTKh7kTAiAdSRg05P8QPazgh03ZE/xCEc43eZ4RSS61sMNM+dTwZg==",
   "notes": {
-    "ar": "الانترو والاسم بقوا Zentrix Studio — by ZORIX|تتبّع الحركة أسرع والبرنامج مش بيعلّق|البحث عن الأدوات وفي B-Roll بيفهم المصري",
-    "en": "The intro and name are now Zentrix Studio — by ZORIX|Faster motion tracking without freezing|Tool and B-Roll search understand Egyptian"
+    "ar": "مكتبة الأصوات الكبيرة: اختار فولدر الأصوات مرة واحدة (زي SOUND EFFECTS) وكل الأقسام بتظهر بالعربي — بريميوم، ترند، ووش، سينمائي، ميمز…|بحث في آلاف الأصوات، اسمع وضيف عند المؤشر بضغطة|🏷 على أي صوت من المكتبة يخليه من أصوات البراند",
+    "en": "Big sound library: choose the sounds folder once (e.g. SOUND EFFECTS) and every section shows up — premium, viral, whoosh, cinematic, memes…|Search thousands of sounds, listen and drop at the playhead in one click|🏷 on any library sound adds it to the brand"
   }
 }
