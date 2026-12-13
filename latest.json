@@ -1,12 +1,12 @@
 {
-  "version": "2.6.0",
-  "file": "Zentrix-Studio-update-2.6.0.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.6.0.zip",
-  "sha256": "b01d757e128bec6f91e5919834a8d0be144100922b3ba485d69a7cdd198b0bef",
-  "size": 29375346,
-  "sig": "MEYCIQC6j/sOl88eT23pxqztwQ+tXOmJ+b2Aadis2VPSnoBb/AIhAN0qU9quv6gss+kqQXuPgfIjzPfJX5s0dE/kQWkCgRaW",
+  "version": "2.6.2",
+  "file": "Zentrix-Studio-update-2.6.2.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.6.2.zip",
+  "sha256": "67325769a30e5b06a247dfafcb8cf224c561a8ac99a2933bd5b86555ab5f80d5",
+  "size": 29381127,
+  "sig": "MEYCIQDc4h3q77lZpwJqzPs1L5sEczVC92zrgX52t00E2Qk6LAIhAIDejHmjhC5D21dspOCjuSnatf2ng8NH0eJs62sdoKHC",
   "notes": {
-    "ar": "زووم تلقائي: الـ AI بيعمل زووم على الجمل القوية لوحده|مؤثرات صوتية تلقائية من الكلام + توليد صوت من وصف|بي رول تلقائي من الكلام (لقطات مجانية)|تصفير الشتايم المصري والإنجليزي (بيب)|سبليت سكرين، بوب آوت، وتحويل المقاس لـ ٩:١٦ وغيره|ريتاتش البشرة والوش ولون الشفايف|+3000 موشن جرافيك: كاروسيل ٣D (16 شكل) ومط عربي (كشيدة)|120 ستايل كابشن جاهز (كاريوكي، كلمة كلمة، نيون…)|مكتبة الأصوات والانتقالات بتتعرف من هارد الفريق لوحدها بأقسامها + 14 انتقال جديد",
-    "en": "Auto zoom on the strong lines|Auto sound effects from speech + sound from a description|Auto B-roll from speech (free stock)|Bleep Egyptian and English swear words|Split screen, pop out and resize to 9:16 and more|Face & skin retouch with lip colour|3,000+ motion graphics: 3D carousel (16 looks) and Arabic stretch|120 ready caption styles|Team sound and transition libraries found automatically with their sections + 14 new transitions"
+    "ar": "تتبّع الحركة بقى بأنواع: وش، حاجة/منتج/عربية، كلمة أو كتابة، أو أي حاجة بإيدك — وكل نوع ليه إعداداته|الـ AI بيلاقي الوش أو الحاجة أو الكلمة لوحده في أول فريم|التتبّع اتعمل من جديد: بيتابع المكان والحجم واللف، أنعم من غير رعشة، وأسرع ٣ مرات|إشعار التحديث بقى بيطلع لوحده من فوق أول ما ينزل تحديث جديد|انتقالات الهارد: فيلم برن وجليتش، والخلفيات المتحركة والجرين سكرين",
+    "en": "Tracking by target: face, object, written word, or anything you draw — each with its own settings|The AI finds the face, object or word on the first frame|Tracker rebuilt: position, size and rotation; smooth and 3x faster|Update notifications now slide in from the top as soon as one is out|Drive transitions plus animated backgrounds and green screen"
   }
 }
