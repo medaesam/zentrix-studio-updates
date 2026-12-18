@@ -1,12 +1,12 @@
 {
-  "version": "2.16.1",
-  "file": "Zentrix-Studio-update-2.16.1.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.16.1.zip",
-  "sha256": "4700fc11a16ed7d87f4fc0d8a4a966732e3b7da74953cf38825b0588c43c4601",
-  "size": 49903971,
-  "sig": "MEYCIQD06NgNyyfQVGL6r1/iNxl2o537jHKEOdLGcKbr1oe4tAIhAPhd88KsmYBLYucoyGxt4EOCO/I4aF/NKY8Rw2M+za2H",
+  "version": "2.17.0",
+  "file": "Zentrix-Studio-update-2.17.0.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.17.0.zip",
+  "sha256": "846ce4f3c7610c45eb4610765ea9db6b1bc6bcc1db61610ad0229dea395110aa",
+  "size": 49924146,
+  "sig": "MEYCIQDbcU4f6Ix2aDpNlk231j90S/J2qNX2310E/7odC7tffQIhAMuiWJXcYkySOXb1vT39jdWC/iNaLeiLcBLFE1tBkwSA",
   "notes": {
-    "ar": "إصلاح مقاس الانتقالات على الفيديوهات الرأسية (9:16) والعرضية: الفيلم برن واللايت ليك والخلفيات والـ 50 انتقال بقوا يتظبطوا ويلفوا أوتوماتيك على مقاس السيكونس من غير حواف سودا|كابشنز 3.0 بريميوم: AI Phrase Emphasis، معاينة حية، جريدينت ثلاثي، و630 ستايل|استوديو فويس أوفر بالـ AI (TTS) مدمج (Gemini / ElevenLabs / OpenAI)|أنيميشن الكلام اتوسّع لـ 48 حركة احترافية مع معاينة حية و3D وجليتش|مركز المحاذاة والتحجيم (Transform Hub) لبريمير وأفتر + الحلقة السريعة Quick Ring (Alt+Space)|تضمين باك N4 Pro SFX (7 أصوات) + قسم الأخيرة",
-    "en": "Fixed transitions aspect ratio on vertical (9:16) & landscape sequences: Film Burns, Light Leaks, Elements & 50 ZXT transitions now auto-rotate and fill exact sequence dimensions with zero black bars|Captions 3.0 Premium: AI Phrase Emphasis, Live Preview, Tri-Color Gradient & 630 styles|Built-in AI Voice-Over (TTS) Studio (Gemini / ElevenLabs / OpenAI)|48 Text Animation Pro presets with live previews, 3D flips & glitch|Transform & Align Hub (Pr + AE) + Zentrix Quick Ring (Alt+Space)|Embedded N4 Pro SFX Pack (7 sounds) + Recent tab"
+    "ar": "إضافة أداة «زجاج أثير» الجديدة المستقلة (زجاج أثير المضلّع Fluted Glass بشرائط انكسار ضوئي طولية حقيقية فوق الفيديو المتحرك، توهج حافة أثير السماوي، زوايا غير متماثلة، و6 قوالب جاهزة تشمل بطاقة الضيف وشريط السوشيال وبانل أثير) مع الإبقاء على أشكال الزجاج القديمة بدون أي تعديل.",
+    "en": "Added brand-new standalone Atheer Fluted Glass tool (true cylindrical-lens vertical fluted refraction over live video, signature Atheer cyan edge glow, asymmetric corners, and 6 presets including Guest Card, Social Bar & Atheer Panel) while leaving existing Glass Shapes untouched."
   }
 }
