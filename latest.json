@@ -1,12 +1,12 @@
 {
-  "version": "2.6.2",
-  "file": "Zentrix-Studio-update-2.6.2.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.6.2.zip",
-  "sha256": "67325769a30e5b06a247dfafcb8cf224c561a8ac99a2933bd5b86555ab5f80d5",
-  "size": 29381127,
-  "sig": "MEYCIQDc4h3q77lZpwJqzPs1L5sEczVC92zrgX52t00E2Qk6LAIhAIDejHmjhC5D21dspOCjuSnatf2ng8NH0eJs62sdoKHC",
+  "version": "2.16.0",
+  "file": "Zentrix-Studio-update-2.16.0.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.16.0.zip",
+  "sha256": "daf33ea57fafad526af55d7dddedec21ada521d682d2dcf993fd42e81558d9e1",
+  "size": 49902936,
+  "sig": "MEUCIAh03DZRW/EtS6z+dQriKNiC8kYyTqPzqJsHsArPsSPbAiEAh6lY1IbD8yt4LSx8P6NrPg7I+zSmKmC/teQ22J4Jctw=",
   "notes": {
-    "ar": "تتبّع الحركة بقى بأنواع: وش، حاجة/منتج/عربية، كلمة أو كتابة، أو أي حاجة بإيدك — وكل نوع ليه إعداداته|الـ AI بيلاقي الوش أو الحاجة أو الكلمة لوحده في أول فريم|التتبّع اتعمل من جديد: بيتابع المكان والحجم واللف، أنعم من غير رعشة، وأسرع ٣ مرات|إشعار التحديث بقى بيطلع لوحده من فوق أول ما ينزل تحديث جديد|انتقالات الهارد: فيلم برن وجليتش، والخلفيات المتحركة والجرين سكرين",
-    "en": "Tracking by target: face, object, written word, or anything you draw — each with its own settings|The AI finds the face, object or word on the first frame|Tracker rebuilt: position, size and rotation; smooth and 3x faster|Update notifications now slide in from the top as soon as one is out|Drive transitions plus animated backgrounds and green screen"
+    "ar": "كابشنز 3.0 بريميوم: AI Phrase Emphasis، معاينة حية فورية، جريدينت ثلاثي، و630 ستايل مصنّفين|استوديو فويس أوفر بالـ AI (TTS) مدمج (Gemini / ElevenLabs / OpenAI) ينزل على التايملاين فوراً|أنيميشن الكلام اتوسّع من 7 ← 48 حركة احترافية مع معاينة حية و3D وجليتش ومفضلة|مركز المحاذاة والتحجيم (Transform Hub) لبريمير وأفتر: ارتكاز 3×3، محاذاة، Fit/Fill، قلب، وتحريك بالبيكسل|الحلقة السريعة (Zentrix Quick Ring — Alt+Space): دايرة أوامر بـ 8 أقسام و5 ثيمات|تضمين باك N4 Pro SFX (7 أصوات حديثة) + قسم الأخيرة في مكتبة المؤثرات",
+    "en": "Captions 3.0 Premium: AI Phrase Emphasis, instant Live Preview, Tri-Color Gradient & 630 categorized styles|Built-in AI Voice-Over (TTS) Studio (Gemini / ElevenLabs / OpenAI) straight onto your timeline|Text Animation Pro expanded from 7 to 48 presets with live previews, 3D flips, glitch, neon & favourites|Transform & Align Hub for Premiere & AE: 3x3 Anchor, 6-way Align, Fit/Fill, Flip H/V & Pixel Nudge|Zentrix Quick Ring (Alt+Space): radial 8-wedge action menu with sub-actions & 5 accent themes|Embedded N4 Pro SFX Pack (7 modern sounds) + Recent tab in Sound Effects"
   }
 }
