@@ -1,12 +1,12 @@
 {
-  "version": "2.16.0",
-  "file": "Zentrix-Studio-update-2.16.0.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.16.0.zip",
-  "sha256": "daf33ea57fafad526af55d7dddedec21ada521d682d2dcf993fd42e81558d9e1",
-  "size": 49902936,
-  "sig": "MEUCIAh03DZRW/EtS6z+dQriKNiC8kYyTqPzqJsHsArPsSPbAiEAh6lY1IbD8yt4LSx8P6NrPg7I+zSmKmC/teQ22J4Jctw=",
+  "version": "2.16.1",
+  "file": "Zentrix-Studio-update-2.16.1.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.16.1.zip",
+  "sha256": "4700fc11a16ed7d87f4fc0d8a4a966732e3b7da74953cf38825b0588c43c4601",
+  "size": 49903971,
+  "sig": "MEYCIQD06NgNyyfQVGL6r1/iNxl2o537jHKEOdLGcKbr1oe4tAIhAPhd88KsmYBLYucoyGxt4EOCO/I4aF/NKY8Rw2M+za2H",
   "notes": {
-    "ar": "كابشنز 3.0 بريميوم: AI Phrase Emphasis، معاينة حية فورية، جريدينت ثلاثي، و630 ستايل مصنّفين|استوديو فويس أوفر بالـ AI (TTS) مدمج (Gemini / ElevenLabs / OpenAI) ينزل على التايملاين فوراً|أنيميشن الكلام اتوسّع من 7 ← 48 حركة احترافية مع معاينة حية و3D وجليتش ومفضلة|مركز المحاذاة والتحجيم (Transform Hub) لبريمير وأفتر: ارتكاز 3×3، محاذاة، Fit/Fill، قلب، وتحريك بالبيكسل|الحلقة السريعة (Zentrix Quick Ring — Alt+Space): دايرة أوامر بـ 8 أقسام و5 ثيمات|تضمين باك N4 Pro SFX (7 أصوات حديثة) + قسم الأخيرة في مكتبة المؤثرات",
-    "en": "Captions 3.0 Premium: AI Phrase Emphasis, instant Live Preview, Tri-Color Gradient & 630 categorized styles|Built-in AI Voice-Over (TTS) Studio (Gemini / ElevenLabs / OpenAI) straight onto your timeline|Text Animation Pro expanded from 7 to 48 presets with live previews, 3D flips, glitch, neon & favourites|Transform & Align Hub for Premiere & AE: 3x3 Anchor, 6-way Align, Fit/Fill, Flip H/V & Pixel Nudge|Zentrix Quick Ring (Alt+Space): radial 8-wedge action menu with sub-actions & 5 accent themes|Embedded N4 Pro SFX Pack (7 modern sounds) + Recent tab in Sound Effects"
+    "ar": "إصلاح مقاس الانتقالات على الفيديوهات الرأسية (9:16) والعرضية: الفيلم برن واللايت ليك والخلفيات والـ 50 انتقال بقوا يتظبطوا ويلفوا أوتوماتيك على مقاس السيكونس من غير حواف سودا|كابشنز 3.0 بريميوم: AI Phrase Emphasis، معاينة حية، جريدينت ثلاثي، و630 ستايل|استوديو فويس أوفر بالـ AI (TTS) مدمج (Gemini / ElevenLabs / OpenAI)|أنيميشن الكلام اتوسّع لـ 48 حركة احترافية مع معاينة حية و3D وجليتش|مركز المحاذاة والتحجيم (Transform Hub) لبريمير وأفتر + الحلقة السريعة Quick Ring (Alt+Space)|تضمين باك N4 Pro SFX (7 أصوات) + قسم الأخيرة",
+    "en": "Fixed transitions aspect ratio on vertical (9:16) & landscape sequences: Film Burns, Light Leaks, Elements & 50 ZXT transitions now auto-rotate and fill exact sequence dimensions with zero black bars|Captions 3.0 Premium: AI Phrase Emphasis, Live Preview, Tri-Color Gradient & 630 styles|Built-in AI Voice-Over (TTS) Studio (Gemini / ElevenLabs / OpenAI)|48 Text Animation Pro presets with live previews, 3D flips & glitch|Transform & Align Hub (Pr + AE) + Zentrix Quick Ring (Alt+Space)|Embedded N4 Pro SFX Pack (7 sounds) + Recent tab"
   }
 }
