@@ -1,12 +1,12 @@
 {
-  "version": "2.17.0",
-  "file": "Zentrix-Studio-update-2.17.0.zip",
-  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.17.0.zip",
-  "sha256": "846ce4f3c7610c45eb4610765ea9db6b1bc6bcc1db61610ad0229dea395110aa",
-  "size": 49924146,
-  "sig": "MEYCIQDbcU4f6Ix2aDpNlk231j90S/J2qNX2310E/7odC7tffQIhAMuiWJXcYkySOXb1vT39jdWC/iNaLeiLcBLFE1tBkwSA",
+  "version": "2.17.1",
+  "file": "Zentrix-Studio-update-2.17.1.zip",
+  "url": "https://raw.githubusercontent.com/medaesam/zentrix-studio-updates/main/Zentrix-Studio-update-2.17.1.zip",
+  "sha256": "5971a448fd8130ae879d7a9c5e242cb07760a4760702306d9b088d4056c17917",
+  "size": 49924541,
+  "sig": "MEUCIGhWWcuNMZXVhwNEBciHIoP0YZYE/ks8S/M2TqERuLK3AiEAs53zXFm2TE/oo0zTktEaVWJ+m+DThOjSMJV0QWu85Kg=",
   "notes": {
-    "ar": "إضافة أداة «زجاج أثير» الجديدة المستقلة (زجاج أثير المضلّع Fluted Glass بشرائط انكسار ضوئي طولية حقيقية فوق الفيديو المتحرك، توهج حافة أثير السماوي، زوايا غير متماثلة، و6 قوالب جاهزة تشمل بطاقة الضيف وشريط السوشيال وبانل أثير) مع الإبقاء على أشكال الزجاج القديمة بدون أي تعديل.",
-    "en": "Added brand-new standalone Atheer Fluted Glass tool (true cylindrical-lens vertical fluted refraction over live video, signature Atheer cyan edge glow, asymmetric corners, and 6 presets including Guest Card, Social Bar & Atheer Panel) while leaving existing Glass Shapes untouched."
+    "ar": "ترقية محرك «زجاج أثير المضلّع» بشرائط كريستال Overlay حقيقية (تلمع مع الضوء وتفضل سوداء فخمة على الغامق) + شريط التوهج السماوي العريض + ترتيب الأداة في أعلى قسم الموشن وتمييز قوالب الزجاج الفروست القديمة باسم واضح بدون لمسها.",
+    "en": "Upgraded Atheer Fluted Glass to true optical overlay crystal flutes (luminous over highlights, deep glossy smoke over shadows), bold Atheer cyan edge bar, exact social bar layout, and separated tool title from Frosted Glass Pack without touching existing glass."
   }
 }
